@@ -1,0 +1,21 @@
+{
+  "full_name": "Saif Ul Mehdi",
+  "name": "Saif",
+  "current_role": "Freelancer",
+  "location": "Hyderabad, India",
+  "email": "mehdi.saiful@gmail.com",
+  "linkedin": "linkedin.com/in/dr-saif-ul-mehdi",
+  "specialties": [
+    "Python Programming",
+    "Machine Learning",
+    "Data Analysis"
+  ],
+  "years_experience": 3,
+  "education": [
+    {
+      "degree": "PhD in Chemical Engineering",
+      "institution": "IIT Madras",
+      "year": "2024"
+    }
+  ]
+}
